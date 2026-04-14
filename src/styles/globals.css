@@ -1,0 +1,17 @@
+:root {
+ --color-bg: #fdf8f6;
+    --dusty-rose: #c9796a;
+    --soft-peach: #e8b4a0;
+    --color-dark: #2d2020;
+    --color-muted: #8a7070;
+    --font-display: 'Cormorant Garamond', serif;
+    --font-body: 'DM Sans', sans-serif;
+    --radius: 2rem;
+    --transition: 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+body {
+  background: var(--color-bg);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+}
